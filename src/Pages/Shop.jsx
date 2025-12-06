@@ -1,6 +1,5 @@
 import React from 'react'
-import Shopbanner from '../Component/Shop/shopbanner'
-
+import Shopbanner from '../Component/Shop/Shopbanner.jsx';
 const Shop = () => {
   return (
     <>
